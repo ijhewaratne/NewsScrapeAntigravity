@@ -1,0 +1,9 @@
+feedparser
+pyyaml
+python-dateutil
+moviepy
+edge-tts
+Pillow
+requests
+beautifulsoup4
+lxml

@@ -1,0 +1,223 @@
+[
+  {
+    "topic": "AI",
+    "title": "SpaceX acquires xAI, plans 1 million satellite constellation to power it",
+    "source": "Ars Technica - All content",
+    "url": "https://arstechnica.com/space/2026/02/spacex-acquires-xai-plans-1-million-satellite-constellation-to-power-it/",
+    "published_at": "2026-02-02T21:55:44+00:00",
+    "summary_6_bullets": [
+      "\"This marks not just the next chapter, but the next book in SpaceX and xAI's mission.\"."
+    ],
+    "1_sentence_takeaway": "\"This marks not just the next chapter, but the next book in SpaceX and xAI's mission.",
+    "3_keywords": [
+      "plans",
+      "acquires",
+      "million"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  },
+  {
+    "topic": "AI",
+    "title": "xAI joins SpaceX",
+    "source": "Hacker News",
+    "url": "https://www.spacex.com/updates",
+    "published_at": "2026-02-02T21:51:22+00:00",
+    "summary_6_bullets": [
+      "<a href=\"https://news.ycombinator.com/item?id=46862170\">Comments</a>."
+    ],
+    "1_sentence_takeaway": "<a href=\"https://news.",
+    "3_keywords": [
+      "joins",
+      "ycombinator",
+      "46862170"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  },
+  {
+    "topic": "AI",
+    "title": "Russian drones use Starlink, but Ukraine has plan to block their Internet access",
+    "source": "Ars Technica - All content",
+    "url": "https://arstechnica.com/tech-policy/2026/02/russian-drones-use-starlink-but-ukraine-has-plan-to-block-their-internet-access/",
+    "published_at": "2026-02-02T21:32:18+00:00",
+    "summary_6_bullets": [
+      "Defense chief: \"No Ukrainians have been killed by Russian drones using Starlink.\"."
+    ],
+    "1_sentence_takeaway": "Defense chief: \"No Ukrainians have been killed by Russian drones using Starlink.",
+    "3_keywords": [
+      "ukrainians",
+      "russian",
+      "drones"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  },
+  {
+    "topic": "Hardware",
+    "title": "Acemagic Retro X3 Debuts as Ryzen 7 H 255-Powered Retro Mini PC",
+    "source": "TechPowerUp",
+    "url": "https://www.techpowerup.com/345910/acemagic-retro-x3-debuts-as-ryzen-7-h-255-powered-retro-mini-pc",
+    "published_at": "2026-02-02T22:09:44+00:00",
+    "summary_6_bullets": [
+      "Acemagic's latest entry into its retro mini PC line, the Retro X3, is apparently powered by AMD's Ryzen 7 H 255, and it offers a slightly toned-down look compared to the <a href=\"https://www.techpowerup.com/345044/acemagic-shows-amd-gorgon-point-and-intel-panther-lake-mini-pcs-at-ces-2026\" target=\"_blank\">Gorgon Point and Panther Lake devices we previewed at CES earlier this year</a>.",
+      "The Retro X3 has officially launched in China, and is available for pre-order at a price of RMB 1,899 without RAM or storage.",
+      "This translates to around $273, although it will likely be slightly more expensive when it launches globally.",
+      "The Retro X3 will be available with and AMD Ryzen 7 H 255, which is an eight-core CPU with AMD's Zen 4 Architecture and an AMD Radeon 780M iGPU, meaning the mini PC should offer similar low-end gaming performance to the APU in the ASUS ROG Ally or Lenovo Legion Go.",
+      "<br />\n<br />\nIt features modular RAM, with support for up to 128 GB of DDR5-5600 RAM and up to 4 TB of NVMe storage via a 2280 M.2 slot.",
+      "As with the other retro PCs by Acemagic, it features a beige plastic enclosure with a big red power button and plenty of ports."
+    ],
+    "1_sentence_takeaway": "Acemagic's latest entry into its retro mini PC line, the Retro X3, is apparently powered by AMD's Ryzen 7 H 255, and it offers a slightly toned-down look compared to the <a href=\"https://www.",
+    "3_keywords": [
+      "p3cudatuqw0wxybh_thm",
+      "should",
+      "powered"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  },
+  {
+    "topic": "Hardware",
+    "title": "Here are the best Apple Watch deals available right now",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/21289209/best-apple-watch-deals",
+    "published_at": "2026-02-02T22:08:01+00:00",
+    "summary_6_bullets": [
+      "In September, Apple launched its latest fleet of smartwatches, including the Apple Watch Series 11, the SE 3, and the Ultra 3.",
+      "Each wearable offers something a little different (their prices indicate their breadth of features), and we\u2019re already starting to see big price drops.",
+      "Additionally, we\u2019re still recommending some recent predecessors in Apple\u2019s portfolio, [&#8230;]."
+    ],
+    "1_sentence_takeaway": "In September, Apple launched its latest fleet of smartwatches, including the Apple Watch Series 11, the SE 3, and the Ultra 3.",
+    "3_keywords": [
+      "different",
+      "offers",
+      "smartwatches"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  },
+  {
+    "topic": "Hardware",
+    "title": "(PR) Giga Computing Unveils New Motherboards Using Intel Xeon 600 Processor for Workstations",
+    "source": "TechPowerUp",
+    "url": "https://www.techpowerup.com/345911/giga-computing-unveils-new-motherboards-using-intel-xeon-600-processor-for-workstations",
+    "published_at": "2026-02-02T22:01:47+00:00",
+    "summary_6_bullets": [
+      "Giga Computing, a subsidiary of GIGABYTE and a leader in high-performance computing and data center solutions, today announced two new enterprise-grade workstation motherboards for demanding workloads in engineering, AI development, data science, and media creation.",
+      "For Intel Xeon 600 processors for workstations, the first wave of products from Giga Computing includes the GIGABYTE MW94-RP0 and MW54-HP0.",
+      "Designed for a traditional computer chassis, these new motherboards are feature rich and offer a significant boost in AI bound workloads.<br />\n<br />\n<b>Intel Xeon 600 Processors for Workstations</b><br />\nModern workstation workloads are evolving rapidly, driven by AI, higher core density, and the need for faster data movement across the system.",
+      "Intel Xeon 600 processors for workstations are built on the new Redwood Cove+ P-core architecture and the Intel 3 process, delivering a significant leap in compute capability, AI acceleration, and platform bandwidth.",
+      "With expanded PCIe 5.0 connectivity, faster DDR5 memory, and the new W890 workstation chipset, this platform provides a future-ready foundation for professionals tackling demanding workloads in engineering, AI development, data science, and media creation.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/TAo9aIXPEkqs5Kha.jpg\" target=\"_blank\"><img alt=\"\" height=\"130\" src=\"https://tpucdn.com/img/TAo9aIXPEkqs5Kha_thm.jpg\" width=\"248\" /></a> <a href=\"https://www.techpowerup.com/img/IShJrxjOS6XZw07N.jpg\" target=\"_blank\"><img alt=\"\" height=\"130\" src=\"https://tpucdn.com/img/IShJrxjOS6XZw07N_thm.jpg\" width=\"101\" /></a> <a href=\"https://www.techpowerup.com/img/ZjL1IkiSqQimpO6t.jpg\" target=\"_blank\"><img alt=\"\" height=\"130\" src=\"https://tpucdn.com/img/ZjL1IkiSqQimpO6t_thm.jpg\" width=\"129\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/345911/giga-computing-unveils-new-motherboards-using-intel-xeon-600-processor-for-workstations\">Read full story</a></div>."
+    ],
+    "1_sentence_takeaway": "Giga Computing, a subsidiary of GIGABYTE and a leader in high-performance computing and data center solutions, today announced two new enterprise-grade workstation motherboards for demanding workloads in engineering, AI development, data science, and media creation.",
+    "3_keywords": [
+      "height",
+      "unveils",
+      "chipset"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  },
+  {
+    "topic": "Finance",
+    "title": "Tenderergebnis\u00a0\u2013 Unverzinsliche Schatzanweisungen des Bundes (Bubills)",
+    "source": "Allgemeine Dokumente",
+    "url": "https://www.bundesbank.de/de/presse/pressenotizen/bundeswertpapiere/tenderergebnis-unverzinsliche-schatzanweisungen-des-bundes-bubills--988760",
+    "published_at": "2026-02-02T11:00:00+00:00",
+    "summary_6_bullets": [
+      "Details pending."
+    ],
+    "1_sentence_takeaway": "Tenderergebnis\u00a0\u2013 Unverzinsliche Schatzanweisungen des Bundes (Bubills)",
+    "3_keywords": [
+      "tenderergebnis",
+      "schatzanweisungen",
+      "unverzinsliche"
+    ],
+    "confidence_notes": "Medium (Single source). This is not financial advice."
+  },
+  {
+    "topic": "Finance",
+    "title": "Auction result\u00a0\u2013 Federal Treasury discount paper (Bubills)",
+    "source": "Allgemeine Dokumente",
+    "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/auction-result-federal-treasury-discount-paper-bubills--988762",
+    "published_at": "2026-02-02T11:00:00+00:00",
+    "summary_6_bullets": [
+      "Details pending."
+    ],
+    "1_sentence_takeaway": "Auction result\u00a0\u2013 Federal Treasury discount paper (Bubills)",
+    "3_keywords": [
+      "treasury",
+      "discount",
+      "auction"
+    ],
+    "confidence_notes": "Medium (Single source). This is not financial advice."
+  },
+  {
+    "topic": "Finance",
+    "title": "Survey on the Access to Finance of Enterprises: lending conditions tightened",
+    "source": "ECB - European Central Bank",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr260202~71c8405376.en.html",
+    "published_at": "2026-02-02T09:00:00+00:00",
+    "summary_6_bullets": [
+      "Details pending."
+    ],
+    "1_sentence_takeaway": "Survey on the Access to Finance of Enterprises: lending conditions tightened",
+    "3_keywords": [
+      "conditions",
+      "access",
+      "survey"
+    ],
+    "confidence_notes": "Medium (Single source). This is not financial advice."
+  },
+  {
+    "topic": "Nature",
+    "title": "Trump verk\u00fcndet Handelspakt mit Indien - Modi \u00e4u\u00dfert sich nur vage",
+    "source": "tagesschau.de - Die Nachrichten der ARD",
+    "url": "https://www.tagesschau.de/ausland/amerika/usa-indien-abkommen-100.html",
+    "published_at": "2026-02-02T21:48:09+00:00",
+    "summary_6_bullets": [
+      "Die USA und Indien haben sich US-Pr\u00e4sident Trump zufolge auf Zollsenkungen geeinigt.",
+      "Zudem werde Indien kein \u00d6l aus Russland mehr kaufen und in die USA investieren.",
+      "Indiens Premier Modi best\u00e4tigte nur den Zoll-Deal.."
+    ],
+    "1_sentence_takeaway": "Die USA und Indien haben sich US-Pr\u00e4sident Trump zufolge auf Zollsenkungen geeinigt.",
+    "3_keywords": [
+      "handelspakt",
+      "investieren",
+      "zudem"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  },
+  {
+    "topic": "Nature",
+    "title": "Frankreichs Haushalt: Wenig ambitioniert - aber besser als nichts",
+    "source": "tagesschau.de - Die Nachrichten der ARD",
+    "url": "https://www.tagesschau.de/ausland/europa/frankreich-haushalt-114.html",
+    "published_at": "2026-02-02T21:17:12+00:00",
+    "summary_6_bullets": [
+      "Nach monatelangem Gezerre steht der franz\u00f6sische Haushalt.",
+      "Doch reicht der Kompromiss aus? Experten kritisieren, dass weder richtig gespart, noch richtig investiert werde.",
+      "Hauptproblem: die hohen Schulden.",
+      "Von Julia Borutta.."
+    ],
+    "1_sentence_takeaway": "Nach monatelangem Gezerre steht der franz\u00f6sische Haushalt.",
+    "3_keywords": [
+      "haushalt",
+      "julia",
+      "hauptproblem"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  },
+  {
+    "topic": "Nature",
+    "title": "Frankreich: Misstrauensvoten gescheitert - Etat beschlossen",
+    "source": "tagesschau.de - Die Nachrichten der ARD",
+    "url": "https://www.tagesschau.de/ausland/europa/frankreich-haushalt-verabschiedet-102.html",
+    "published_at": "2026-02-02T20:14:42+00:00",
+    "summary_6_bullets": [
+      "Zwei seiner Vorg\u00e4nger waren daran gescheitert, Premier Lecornu hatte mehr Gl\u00fcck: Der franz\u00f6sische Haushalt f\u00fcrs laufende Jahr ist unter Dach und Fach.",
+      "Die Regierung \u00fcberstand zuvor zwei Misstrauensabstimmungen.."
+    ],
+    "1_sentence_takeaway": "Zwei seiner Vorg\u00e4nger waren daran gescheitert, Premier Lecornu hatte mehr Gl\u00fcck: Der franz\u00f6sische Haushalt f\u00fcrs laufende Jahr ist unter Dach und Fach.",
+    "3_keywords": [
+      "haushalt",
+      "frankreich",
+      "regierung"
+    ],
+    "confidence_notes": "Medium (Single source)."
+  }
+]

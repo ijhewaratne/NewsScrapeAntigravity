@@ -1,0 +1,7 @@
+topics:
+  AI:
+    - https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml
+    - http://feeds.arstechnica.com/arstechnica/index
+  Space:
+    - https://www.nasa.gov/rss/dyn/breaking_news.rss
+    - https://spacenews.com/feed/
